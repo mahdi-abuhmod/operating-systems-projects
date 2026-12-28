@@ -1,2 +1,14 @@
-# operating-systems-projects
-Academic projects in operating systems, multithreading and CPU scheduling.
+# Operating Systems Projects
+
+Two coursework projects from my Operating Systems course at Birzeit University. These projects helped me understand how processes, threads, CPU scheduling and resource management work.
+
+## Projects
+
+| Project | Language | Main concepts |
+| --- | --- | --- |
+| [Parallel Sales Processing](os-sales/) | Java | Sequential processing, multiprocessing, multithreading |
+| [CPU Scheduling and Deadlock Recovery](os-scheduler/) | Python | Priority scheduling, aging, resource allocation, deadlock detection and recovery |
+
+Each folder includes the source code, example inputs and instructions for running the project.
+
+These are academic exercises, not production systems.
