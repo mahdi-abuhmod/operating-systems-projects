@@ -12,3 +12,8 @@ Two coursework projects from my Operating Systems course at Birzeit University. 
 Each folder includes the source code, example inputs and instructions for running the project.
 
 These are academic exercises, not production systems.
+
+## Coursework reports
+
+- [Parallel Sales Processing — original assignment report](os-sales/docs/assignment-report.pdf)
+- [CPU Scheduling — original test cases and results](os-scheduler/docs/test-cases-report.pdf)

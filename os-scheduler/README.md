@@ -30,3 +30,7 @@ All seven provided inputs were rerun and matched the earlier review results.
 Times are simulation units. Waiting includes ready-queue time and time blocked on resources. The averages include terminated processes.
 
 The high and medium queues use time slices of three and four ticks, respectively. The low queue does not have the same time-slice rotation. This is the reviewed source version; the exact submitted version has not been confirmed.
+
+## Coursework report
+
+[Original test cases and results (PDF)](docs/test-cases-report.pdf) documents the six example inputs and their simulation results.

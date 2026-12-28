@@ -29,3 +29,7 @@ The included CSV files contain six synthetic records, not the original performan
 All three implementations agreed on these totals in the earlier project review. I rechecked the Clothes query using the sequential and two-thread versions. The multiprocessing version requires compiled classes and was not rerun in this review environment.
 
 The parser expects simple unquoted CSV fields. The process version creates a temporary manifest with local paths and the filter value; do not share it. The small sample is for checking correctness, not measuring speedup.
+
+## Coursework report
+
+[Original assignment report (PDF)](docs/assignment-report.pdf) contains the project methodology, performance measurements, Amdahl's law analysis and source code appendices.
